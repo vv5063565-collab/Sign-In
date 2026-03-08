@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+}
+
+.min-vh-100 {
+    min-height: 100vh;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.flex {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+    justify-content: center;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+/* left */
+.left {
+    width: 50%
+}
+
+.left-bg-image {
+    background-image: url("/assets/images/left-side-image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #ffffff;
+}
+
+.heading {
+    font-family: "Poppins", sans-serif;
+    color: #030712;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 135%;
+    letter-spacing: 0%;
+    padding-top: 48px;
+    padding-bottom: 10px;
+}
+
+.register-here-text {
+    color: #2563EB;
+    cursor: pointer !important;
+}
+
+input {
+    height: 44px;
+    width: 344px;
+    padding-left: 40px;
+    background-color: #F5F8FF;
+    border: 1px solid #E4EAF7;
+}
+
+.message-icon,
+.password-icon {
+    position: absolute;
+    left: 16px;
+    top: 13px;
+    bottom: 13px;
+}
+
+input[placeholder="Email"] {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Lato", sans-serif;
+}
+
+input[placeholder="password"] {
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Lato", sans-serif;
+}
+
+.eye-icon {
+    position: absolute;
+    right: 16px;
+    cursor: pointer !important;
+    top: 13px;
+    bottom: 13px;
+}
+
+input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.sign-in-button {
+    width: 344px;
+    height: 44px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer !important ;
+    color: #FFFFFF;
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(83.67deg, #2194FF 10.02%, #2563EB 90.05%);
+}
+
+.line {
+    width: 340px;
+    border: 1px solid #C9CFDB;
+    opacity: 1;
+    align-items: center;
+}
+
+.line-text {
+    color: #9197A6;
+    position: absolute;
+    left: 35%;
+    transform: translateX(-50%);
+    transform: translateY(-50%);
+    background-color: #FFFFFF;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.google-box,
+.facebook-box {
+    color: #62656D;
+    cursor: pointer !important;
+    border: 1px solid #E4EAF7;
+    border-radius: 6px;
+}
+
+.google-box {
+    padding: 10px 46.2px;
+}
+
+.facebook-box {
+    padding: 10px 38px;
+}
+
+.pt-12 {
+    padding-top: 12px;
+}
+
+.fw-400 {
+    font-weight: 400;
+}
+
+.fs-14 {
+    font-size: 14px;
+}
+
+.font-lato {
+    font-family: "Lato", sans-serif;
+}
+
+.color-grey {
+    color: #62656D;
+}
+
+.line-height-150 {
+    line-height: 150%;
+}
+
+.letter-spacing-0 {
+    letter-spacing: 0;
+}
+
+.margin-top-26 {
+    margin-top: 26px;
+}
+
+.margin-top-20 {
+    margin-top: 20.5px;
+}
+
+.padding-bottom-32 {
+    padding-bottom: 32px;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-8 {
+    gap: 8px;
+}
+
+/* right */
+.right {
+    width: 50%;
+}
+
+.right-bg-image {
+    background-image: url("/assets/images/right-side-image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: 2;
+}
+
+.relative {
+    position: relative;
+}
+
+.right-center-boxes {
+    position: absolute;
+    left: 74.41px;
+    top: 100.43px;
+}
+
+.gradient-lines {
+    position: absolute;
+    top: 94.55px;
+    left: 52.94px;
+}
+
+.icons-box {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    cursor: pointer !important;
+    top: 13%;
+    left: 8.05px;
+    gap: 30px;
+}
+
+.group-image {
+    position: absolute;
+    top: 138.89px;
+    right: 7.8px;
+}
+
+@media (max-width:567px) {
+    .icons-box {
+        display: flex;
+        flex-direction: row;
+        align-items: end;
+        gap: 0;
+        bottom: 0;
+        justify-content: space-between;
+        width: 100%;
+        padding-right: 15px;
+    }
+
+    .gradient-lines {
+        display: none;
+    }
+
+    .right-center-boxes {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        left: auto;
+        width: 100%;
+    }
+
+    .group-image {
+        right: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .right {
+        overflow: hidden;
+    }
+
+}
+
+@media (max-width:991.98px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+    }
+
+    .right {
+        width: 100%;
+    }
+}
